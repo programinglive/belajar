@@ -1,18 +1,25 @@
 <!doctype html>
+<!-- Langkah 1: Baris <!doctype html> memberi tahu browser bahwa file ini adalah dokumen HTML, supaya halaman ditampilkan dengan benar. Jangan hapus baris ini. -->
+<!-- Langkah 2: Tag <html lang="id"> membungkus seluruh halaman dan menyatakan bahasanya Bahasa Indonesia, agar browser dan screen reader membacakan teks dengan benar. -->
 <html lang="id">
   <head>
+    <!-- Langkah 3: Di dalam <head> ada informasi tentang halaman, bukan isi yang terlihat: charset agar huruf Indonesia tampil benar, viewport agar halaman nyaman dibuka di ponsel, dan <title> untuk judul tab browser. -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Profil saya</title>
+    <!-- Langkah 4: Baris <link> menghubungkan file ini dengan styles.css agar tampilannya bisa diatur. File CSS adalah materi pelajaran berikutnya; untuk sekarang biarkan baris ini apa adanya. -->
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
+    <!-- Langkah 5: Semua yang terlihat oleh pengunjung berada di dalam <body>. Tag <main> membungkus konten utama halaman, dan hanya boleh ada satu <main> dalam satu halaman. -->
     <main>
       <header>
+        <!-- Langkah 6: <header> berisi perkenalan. <h1> adalah judul utama halaman dan hanya boleh ada satu; <p> adalah paragraf. Ganti "Nama kamu" dengan namamu dan tulis perkenalan singkatmu sendiri. -->
         <h1>Nama kamu</h1>
         <p>Tulis perkenalan singkat di sini.</p>
       </header>
       <section aria-labelledby="minat">
+        <!-- Langkah 7: Setiap <section> mengelompokkan satu topik. Judul bagiannya memakai <h2> (tingkat di bawah <h1>), lalu daftar minat ditulis dengan <ul> dan <li>. Tambah minat baru dengan membuat baris <li> baru. Atribut aria-labelledby menghubungkan section ini dengan judulnya untuk screen reader, biarkan apa adanya. -->
         <h2 id="minat">Minat saya</h2>
         <ul>
           <li>Minat pertama</li>
@@ -20,6 +27,7 @@
         </ul>
       </section>
       <section aria-labelledby="kontak">
+        <!-- Langkah 8: Bagian kontak berisi link keluar dengan tag <a>. Ganti alamat https://example.com dengan alamat email atau media sosial milikmu, dan tulis teks link yang jelas menjelaskan tujuannya, bukan sekadar "klik di sini". -->
         <h2 id="kontak">Kontak</h2>
         <a href="https://example.com">Ganti dengan link milikmu</a>
       </section>
