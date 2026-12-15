@@ -2,6 +2,27 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [0.0.18](https://github.com/programinglive/belajar/compare/v0.0.17...v0.0.18) (2026-12-15)
+
+
+### 🐛 Bug Fixes
+
+* **pilot:** laporan Discord tidak boleh menggagalkan pilot yang lulus ([513c3dc](https://github.com/programinglive/belajar/commit/513c3dc29f83f3b32cd86a00463ca2d30dc6c0ff))
+
+
+### 🧹 Chores
+
+* **release:** adopt commiter release v2 ([2cc37b6](https://github.com/programinglive/belajar/commit/2cc37b69c8e2b5fbdae00e60c0a1f0cbf2f266fc))
+
+
+### 📝 Documentation
+
+* add contributing guide ([59703de](https://github.com/programinglive/belajar/commit/59703de2e9628c294095a2d6fa3b129ac4cdc2ca))
+* add standard MIT LICENSE file ([ac33eaa](https://github.com/programinglive/belajar/commit/ac33eaaf35fc92300b1d9845d35810d2729fac17))
+* **deploy:** jelaskan poller lama dimatikan saat cutover, bukan tidak pernah ada ([eb7ad11](https://github.com/programinglive/belajar/commit/eb7ad115071b200d17a277ed69c7d0b912080512))
+* **starter:** add step comments to personal page starter ([25a0a18](https://github.com/programinglive/belajar/commit/25a0a18534d1f895410f4ec1de19cad2e9afaa65)), closes [#6](https://github.com/programinglive/belajar/issues/6)
+* update release notes for v0.0.17 ([f7967b5](https://github.com/programinglive/belajar/commit/f7967b564d540c098f0efd0cdb63bb55da9f5fa0))
+
 ### [0.0.17](https://github.com/programinglive/belajar/compare/v0.0.16...v0.0.17) (2026-11-01)
 
 
