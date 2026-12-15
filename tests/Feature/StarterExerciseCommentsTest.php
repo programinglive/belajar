@@ -36,4 +36,28 @@ class StarterExerciseCommentsTest extends TestCase
         $this->assertStringContainsString('Ganti dengan link milikmu', $starter);
         $this->assertStringContainsString('<link rel="stylesheet" href="styles.css">', $starter);
     }
+
+    public function test_personal_page_stylesheet_starter_explains_each_rule_in_plain_language(): void
+    {
+        $stylesheet = file_get_contents(public_path('learn/personal-page/starter/styles.css'));
+
+        $this->assertNotFalse($stylesheet, 'Starter styles.css should be readable');
+
+        $positions = [];
+        foreach (range(1, 5) as $step) {
+            $marker = "Langkah {$step}:";
+            $this->assertStringContainsString($marker, $stylesheet, "Missing step comment: {$marker}");
+            $positions[] = strpos($stylesheet, $marker);
+        }
+
+        $sorted = $positions;
+        sort($sorted);
+        $this->assertSame($sorted, $positions, 'Step comments must appear in file order');
+
+        // The starter rules learners build on must remain exactly as provided.
+        $this->assertStringContainsString('box-sizing: border-box', $stylesheet);
+        $this->assertStringContainsString('width: min(100%, 720px)', $stylesheet);
+        $this->assertStringContainsString('a:focus-visible', $stylesheet);
+        $this->assertStringContainsString('@media (min-width: 768px)', $stylesheet);
+    }
 }

@@ -1,5 +1,7 @@
+/* Langkah 1: Tanda * memilih semua elemen. box-sizing: border-box membuat padding dan border dihitung di dalam lebar elemen, jadi halaman tidak melebar keluar layar. Jangan hapus baris ini. */
 * { box-sizing: border-box; }
 
+/* Langkah 2: body adalah seluruh isi halaman yang terlihat. margin: 0 menghapus jarak bawaan browser di tepi halaman; padding memberi ruang di dalam tepi; font-family system-ui memakai font bawaan sistem; line-height 1.6 memberi jarak antarbaris yang nyaman dibaca; background dan color memilih warna latar dan teks yang kontras. */
 body {
   margin: 0;
   padding: 24px;
@@ -9,6 +11,7 @@ body {
   color: #172033;
 }
 
+/* Langkah 3: main adalah kartu profil di tengah halaman. width: min(100%, 720px) berarti selebar layar tetapi paling lebar 720px; margin: 0 auto menengahkan kartu; padding dan border-radius membuat sudut membulat; background white membuat kartu tampil di atas latar biru muda. */
 main {
   width: min(100%, 720px);
   margin: 0 auto;
@@ -17,6 +20,7 @@ main {
   background: white;
 }
 
+/* Langkah 4: Warna link biru membedakannya dari teks biasa. Blok a:focus-visible di bawah ini menggambar outline oranye saat link menerima fokus keyboard (Tab), agar pengguna keyboard tahu sedang berada di link mana. Jangan hapus blok itu. */
 a { color: #1d4ed8; }
 
 a:focus-visible {
@@ -24,6 +28,7 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
+/* Langkah 5: Pada layar selebar 768px atau lebih (tablet dan laptop), padding diperbesar supaya konten lebih lega. Pada ponsel yang lebih sempit, aturan Langkah 2 dan 3 tetap berlaku. Pola ini disebut mobile-first: mulai dari layar kecil, lalu sesuaikan untuk layar besar. */
 @media (min-width: 768px) {
   body { padding: 64px; }
   main { padding: 48px; }
